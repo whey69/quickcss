@@ -1,0 +1,23 @@
+/* chat bar buttons */
+div[aria-label="Send a gift"],
+div[aria-label="Apps"] {
+    display: none;
+}
+
+/* title bar */
+div[aria-hidden=false] > div > div[data-fullscreen=false] > .theme-dark {
+    display: none;
+}
+:root {
+    --custom-app-top-bar-height: 10px;
+}
+
+/* notifications button */
+div[data-align="stretch"] > div:has(div[aria-label="Notifications"]) {
+    display: none;
+}
+
+/* activity in member list */
+div[role="list"][aria-label="Members"] > h3:has(span[aria-hidden="true"][role="button"]) {
+    display: none;
+}
